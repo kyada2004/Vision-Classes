@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Job Application</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap & Icons -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        body {
+            background-color: #f0f0f0;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .navbar-brand {
+            font-size: 30px;
+            width: 100px;
+        }
+
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f9f9f9;
+            min-width: 245px;
+            box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+            z-index: 1;
+        }
+
+        .dropdown-content a {
+            color: black;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        footer {
+            background-color: #000;
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+            font-family: "Poppins", sans-serif;
+        }
+
+        footer a {
+            color: #ffc400;
+            text-decoration: none;
+            margin: 0 5px;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        header {
+            background-color: #ffbf00;
+            padding: 20px;
+            text-align: center;
+            color: #fff;
+        }
+
+        h1, h2 {
+            color: #ff9900;
+        }
+
+        .form-section {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 600px;
+        }
+
+        .form-wrapper {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 15px;
+        }
+
+        .form-group label {
+            font-weight: bold;
+        }
+
+        .btn-warning {
+            background-color: #ffc107;
+            border: none;
+        }
+
+        ul li span {
+            font-weight: bold;
+        }
+
+        @media (max-width: 767px) {
+            .form-wrapper {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <img src="images/vision.png" alt="" class="navbar-brand img-fluid">
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+    
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item active">
+                    <a class="nav-link" href="index.html">Home <span class="sr-only">(current)</span></a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="aboutus.html">About Us</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link" href="service.html">Services</a>
+                    <div class="dropdown-content">
+                        <a href="tarining page.html">Training</a>
+                        <a href="machin operter.html">CNC/VMC Machine Operator</a>
+                        <a href="job and developer.html">CNC/VMC Job and Developer</a>
+                        <a href="Design and Development.html">Design and Development</a>
+                        <a href="Technical Staff.html">Technical Staff</a>
+                        <a href="office Admin.html">Office & Admin Staff</a>
+                        <a href="House keeping staff.html">House Keeping Staff</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="plasment.html">Placement</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact us.html">Contact Us</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <header>
+        <h1>Job Application</h1>
+    </header>
+
+    <div class="form-wrapper">
+        <div class="form-section">
+            
+            <form action="placement.php" method="POST" enctype="multipart/form-data" onsubmit="return validateForm()">
+                <div class="form-group">
+                    <label>First Name</label>
+                    <input type="text" name="firstName" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label>Last Name</label>
+                    <input type="text" name="lastName" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="text" name="phone" id="phone" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label>Select Service</label>
+                    <select name="service" class="form-control" required>
+                        <option value="">-- Select --</option>
+                        <option>Design and Development</option>
+                        <option>Housekeeping Staff</option>
+                        <option>Job and Developer</option>
+                        <option>Machine Operator</option>
+                        <option>Technical Staff</option>
+                        <option>Office and Admin Staff</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Address</label>
+                    <textarea name="address" class="form-control" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Education</label>
+                    <select name="degree" class="form-control" required>
+                        <option value="">-- Select Degree --</option>
+                        <option>10th</option>
+                        <option>12th</option>
+                        <option>Diploma</option>
+                        <option>Bachelor’s</option>
+                        <option>Master’s</option>
+                        <option>PhD</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Companies</label>
+                    <select name="companies" class="form-control" required>
+                        <option value="">-- Select Companies --</option>
+                        <option>Harsha Engeering</option>
+                        <option>Milacorn</option>
+                        <option>Rexroth</option>
+                        <option>Desma</option>
+                        <option>Inspiron</option>
+                        <option>IR</option>
+                        <option>Windosor</option>
+                        <option>Arvind</option>
+                        <option>TATA</option>
+                        <option>EL</option>
+                        <option>Candila</option>
+                        <option>Indo-Air</option>
+                        <option>Dressor Rand</option>
+                        <option>Essar</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Field Name</label>
+                    <input type="text" name="field" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label>Upload CV</label>
+                    <input type="file" name="cv" id="cv" class="form-control-file" accept=".pdf,.doc,.docx" required>
+                </div>
+                <button type="submit" class="btn btn-warning btn-block">Submit Application</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>
+            <a href="index.html">Home</a> |
+            <a href="about us.html">About</a> |
+            <a href="service.html">Service</a> |
+            <a href="plasment.html">Placement</a> |
+            <a href="contact us.html">Contact</a> |
+            <a href="tarining page.html">Training</a>
+        </p>
+        <p>© 2025 VISION. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function validateForm() {
+            const phone = document.getElementById('phone').value;
+            const file = document.getElementById('cv').value;
+            const allowedExt = /(\.pdf|\.doc|\.docx)$/i;
+
+            if (!/^\d{10}$/.test(phone)) {
+                alert("Enter a valid 10-digit phone number.");
+                return false;
+            }
+
+            if (!allowedExt.exec(file)) {
+                alert("Please upload file in .pdf, .doc, or .docx format.");
+                return false;
+            }
+
+            return true;
+        }
+    </script>
+
+</body>
+
+</html>

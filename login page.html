@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Login Page</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <style>
+        body {
+            background-color: orange;
+        } 
+
+        .input-field {
+            font-size: 15px;
+            background: rgba(7, 0, 0, 0.952);
+            color: #0056b3;
+            height: 50px;
+            width: 100%;
+            padding: 0 10px 0 45px;
+            border: none;
+            border-radius: 30px;
+            outline: none;
+            transition: .2s ease;
+        }
+
+        
+        input-field:hover,
+        .input-field:focus {
+            background: rgba(255, 255, 255, 0.25);
+        }
+
+        ::-webkit-input-placeholder {
+            color: aqua;
+        }
+
+        .input-box i {
+            position: relative;
+            top: -35px;
+            left: 17px;
+            color: #06111d;
+        }
+
+        .input-box1 {
+            position: relative;
+            border: 1px solid #ccc;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .input-box1 img {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 2;
+        }
+
+        .submit {
+            font-size: 15px;
+            font-weight: 500;
+            color: black;
+            height: 45px;
+            width: 100%;
+            border: none;
+            border-radius: 30px;
+            outline: none;
+            background: rgba(255, 255, 255, 0.7);
+            cursor: pointer;
+            transition: .3s ease-in-out;
+        }
+
+        .submit:hover {
+            background: rgba(255, 255, 255, 0.5);
+            box-shadow: 1px 5px 7px 1px rgba(0, 0, 0, 0.2);
+        }
+
+        .form-border {
+            border: 1px solid #ccc;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #e7eef7;
+            box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn-primary {
+            background-color: #06111d;
+            border: none;
+        }
+
+        .btn-primary:hover {
+            background-color: #0056b3;
+        }
+
+        .btn-primary:active {
+            background-color: #004085;
+            box-shadow: 0px 5px 15px 0px rgba(0, 0, 0, 0.2);
+        }
+        footer {
+            background-color: #000;
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+        }
+
+
+        .education,
+        footer {
+            font-family: "poppins", sans-serif;
+        }
+        .navbar-brand {
+            font-size: 30px;
+            width: 100px;
+        }
+        
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f9f9f9;
+            min-width: 150px;
+            box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+            z-index: 1;
+        }
+        
+        .dropdown-content a {
+            color: black;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+        }
+        
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <a class="navbar-brand" href="index.html">
+            <img src="images/vision.png" alt="Your Logo" style="width: 100px; height: auto;">
+        </a>
+    
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+    
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav mr-auto">
+                <li class="nav-item active">
+                    <a class="nav-link" href="index.html">Home <span class="sr-only">(current)</span></a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about us.html">About Us</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="service.html" id="navbarDropdown" role="button"
+                        data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        Services
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <a class="dropdown-item" href="tarining page.html">Training</a>
+                        <a class="dropdown-item" href="page details/machin operter.html">CNC/VMC Machine operator</a>
+                        <a class="dropdown-item" href="page details/job and developer.html">CNC/VMC job and Developer</a>
+                        <a class="dropdown-item" href="page details/Design and Development.html">Desing and development</a>
+                        <a class="dropdown-item" href="page details/Technical Staff.html">Technical staff</a>
+                        <a class="dropdown-item" href="page details/office Admin.html">Office & Admin Staff</a>
+                        <a class="dropdown-item" href="page details/House keeping staff.html">House Keeping Staff</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="plasment.html">Placement</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact us.html">Contact Us</a>
+                </li>
+            </ul>
+            <div class="d-flex">
+                <a href="registaion.html" class="btn btn-primary mr-2">Register</a>
+                <a href="reset password.html" class="btn btn-secondary">Forget Password</a>
+            </div>
+        </div>
+    </nav>
+    
+
+    <div class="container">
+        <h2 class="text-center"> Login </h2>
+        <form class="form-border" action="login.php" method="POST">
+            <div class="form-group">
+                <div class="input-box">
+                    <label for="username">Email:</label>
+                    <input type="email" class="input-field" id="username" name="email" placeholder="Enter email" required>
+                </div>
+            </div>
+            <div class="form-group">
+                <div class="input-box">
+                    <label for="pwd">Password:</label>
+                    <input type="password" class="input-field" id="pwd" name="password" placeholder="Enter password" required>
+                </div>
+            </div>
+            <button type="submit" class="btn btn-primary">Login</button>
+        
+
+            <div class="row">
+                <div class="col-sm-6 text-left">
+                    <p>Don't have an account? <a href="registaion.html">Register</a></p>
+                </div>
+                <div class="col-sm-6 text-right">
+                    <a href="reset password.html">Forget password</a>
+                </div>
+            </div>
+        </form>
+        <form class="form-signin">
+            <div class="g-signin2" data-onsuccess="onSignIn"></div>
+        </form>
+
+       
+
+        <script>
+            function onSignIn(googleUser) {
+                var id_token = googleUser.getAuthResponse().id_token;
+                var xhr = new XMLHttpRequest();
+                xhr.open('POST', 'your-backend-url-here');
+                xhr.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
+                xhr.onload = function () {
+                    console.log('Signed in as: ' + xhr.responseText);
+                };
+                xhr.send('idtoken=' + id_token);
+            }
+        </script>
+
+        <script src="https://apis.google.com/js/platform.js" async defer></script>
+    </div>
+    <footer>
+        <p><a href="index.html">Home</a> | <a href="about us.html">About </a>|<a href="service.html"> Service </a>|
+            <a href="plasment.html">Placement </a>| <a href="contact us.html.">Contact</a> | <a
+                href="tarining page.html">Training</a>
+        </p>
+
+        <p>© 2025 VISION. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cnc/vmc machine Operter</title>
+    <!-- Bootstrap 4 CSS -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- jQuery, Popper.js, Bootstrap JS -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        footer {
+            background-color: #000;
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+        }
+
+
+        .education,
+        footer {
+            font-family: "poppins", sans-serif;
+        }
+
+        .navbar-brand {
+            font-size: 30px;
+            width: 100px;
+        }
+
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f9f9f9;
+            min-width: 245px;
+            box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+            z-index: 1;
+        }
+
+        .dropdown-content a {
+            color: black;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        header {
+            background-color: hsl(46, 84%, 33%);
+            font: rgba(12, 9, 9, 0.089);
+            text-align: center;
+            padding: 10px;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+   
+
+        .card-box {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            width: 100%;
+            max-width: 960px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background-color: #fff;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card h2 {
+            padding: 10px;
+            text-align: center;
+        }
+
+        .card p {
+            padding: 10px;
+            font-size: 16px;
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .text {
+            width: 40%;
+        }
+
+        .image {
+            width: 40%;
+        }
+
+        img {
+            width: 200px;
+            height: 400px;
+            height: auto;
+        }
+
+        .homepage .content .text {
+            font-size: 17px;
+        }
+
+        .content a {
+            font-size: 17px;
+            padding: 9px 20px;
+        }
+
+        .contact .row {
+            flex-direction: column;
+        }
+
+        .contact .row .col {
+            width: 100%;
+        }
+
+        .contact .row .col:last-child {
+            margin-top: 40px;
+        }
+
+        @media screen and (max-width: 600px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .text,
+            .image {
+                width: 100%;
+            }
+        }
+
+        .form-wrapper {
+            background-color: white;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .form-wrapper form {
+            background-color: hsl(46, 84%, 33%);
+            padding: 20px;
+            border-radius: 8px;
+            width: 100%;
+            max-width: 500px;
+            color: white;
+        }
+
+        .form-wrapper h4 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .form-control,
+        .form-control-file,
+        select,
+        textarea {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <img src="images/vision.png" alt="" class="navbar-brand img-fluid">
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+    
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item active">
+                    <a class="nav-link" href="index.html">Home <span class="sr-only">(current)</span></a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about us.html">About Us</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link" href="service.html">Services</a>
+                    <div class="dropdown-content">
+                        <a href="tarining page.html">Training</a>
+                        <a href="machin operter.html">CNC/VMC Machine operator</a>
+                        <a href="job and developer.html">CNC/VMC job and Developer</a>
+                        <a href="Design and Development.html">Desing and development</a>
+                        <a href="Technical Staff.html">Technical staff</a>
+                        <a href="office Admin.html">Office & Admin Staff</a>
+                        <a href="House keeping staff.html">House Keeping Staff</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="plasment.html">Placement</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact us.html">Contact Us</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    
+    <header color="sky blue">
+        <h1>CNC/VMC Job and Developer </h1>
+    </header>
+
+    <main>
+        <h2>CNC/VMC Job and Developer</h2>
+        <p>
+        <ul>
+            <li>
+                CNC/VMC job is a sequence of commands sent from the control to the cutting tool or engraving tool to
+                complete the manufacturing process. These jobs can be executed manually by an operator or can be
+                generated
+                by CAD/CAM software automatically.</li>
+
+            <li> A CNC/VMC developer, also known as a machine tool programmer, is responsible for interpreting the
+                manufacturing data and generating the necessary G-code for the control. The G-code is a set of
+                instructions
+                that the control can understand and execute to complete the manufacturing process.</li>
+
+            <li>Some of the essential tasks of a CNC/VMC developer include:</li>
+
+            <li> Setting up the CNC/VMC machine: Ensuring that the machine is correctly aligned, calibrated, and zeroed
+                to
+                minimize errors and enhance productivity.</li>
+
+            <li> Generating G-code: Translating the manufacturing data provided by the CAD/CAM software into G-code.
+                This
+                process involves considering factors such as toolpath optimization, machining strategies, and cutting
+                tool
+                maintenance.</li>
+
+            <li>Testing and debugging G-code: Verifying the G-code for any errors, inconsistencies, or discrepancies
+                between
+                the expected and actual manufacturing process.</li>
+
+            <li> Setting up machine tools: Ensuring that the machine tools, such as lathes, mills, or 3D printers, are
+                properly configured to perform the desired tasks.
+            </li>
+            <li> Adjusting machine performance: Continuously monitoring and optimizing the machine's performance based
+                on
+                feedback from the operator and any generated reports.</li>
+        </ul>
+        </p>
+    </main>
+    <div class="card-box">
+        <div class="card">
+            <img src="jpg\job1.jpeg" alt="job1">
+
+        </div>
+        <div class="card">
+            <img src="jpg/job2.jpeg" alt="job2">
+
+        </div>
+        <div class="card">
+            <img src="jpg/job3.jpeg" alt="job3">
+
+        </div>
+    </div>
+    <div class="container">
+        <div class="text">
+            <h1>CNC/VMC job & Developer</h1>
+            <p>
+            <ul>
+                <li>you must have an account Register </li>
+                <!-- <li>Attned all lactuer. </li> -->
+                <li>after tranning and get certificate </li>
+                <li>your tranning course apply certificate</li>
+                <li>collect certificate</li>
+            </ul>
+            all information collect by course to check address and come to office.
+            </p>
+        </div>
+        <div class="image">
+            <img src="jpg/vectore-smart.png" alt="Image">
+        </div>
+    </div>
+    <div class="form-wrapper">
+        <form action="admission.php" method="POST" enctype="multipart/form-data">
+            <h4>Register with Us</h4>
+
+            <div class="form-group">
+                <label for="first_name">First Name</label>
+                <input type="text" name="first_name" id="first_name" class="form-control" required>
+            </div>
+
+            <div class="form-group">
+                <label for="last_name">Last Name</label>
+                <input type="text" name="last_name" id="last_name" class="form-control" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="text" name="phone" id="phone" class="form-control" required>
+            </div>
+
+            <div class="form-group">
+                <label for="service">Select Service</label>
+                <select name="service" id="service" class="form-control" required>
+                    <option value="">-- Select Service --</option>
+                    <option>Design and Development</option>
+                    <option>Housekeeping Staff</option>
+                    <option>Job and Developer</option>
+                    <option>Machine Operator</option>
+                    <option>Technical Staff</option>
+                    <option>Office and Admin Staff</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="address">Address</label>
+                <textarea name="address" id="address" class="form-control" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="degree">Select Degree</label>
+                <select name="degree" id="degree" class="form-control" required>
+                    <option value="">-- Select Degree --</option>
+                    <option>10th</option>
+                    <option>12th</option>
+                    <option>Diploma</option>
+                    <option>Bachelor’s</option>
+                    <option>Master’s</option>
+                    <option>PhD</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="field">Field Name</label>
+                <input type="text" name="field" id="field" class="form-control" required>
+            </div>
+
+            <div class="form-group">
+                <label for="cv">Upload Your CV</label>
+                <input type="file" name="cv" id="cv" class="form-control-file" required>
+            </div>
+
+            <button type="submit" class="btn btn-warning btn-block">Submit</button>
+        </form>
+    </div>
+
+
+    <footer>
+        <p><a href="index.html">Home</a> | <a href="about us.html">About </a>|<a href="service.html"> Service </a>|
+            <a href="plasment.html">Placement </a>| <a href="contact us.html.">Contact</a> | <a
+                href="tarining page.html">Training</a>
+        </p>
+
+        <p>© 2025 VISION. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>

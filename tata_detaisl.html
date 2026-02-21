@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Harsha Company - Design and Development</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap & Icons -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        body {
+            background-color: #f0f0f0;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .navbar-brand {
+            font-size: 30px;
+            width: 100px;
+        }
+
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f9f9f9;
+            min-width: 245px;
+            box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+            z-index: 1;
+        }
+
+        .dropdown-content a {
+            color: black;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        footer {
+            background-color: #222;
+            color: #fff;
+            padding: 15px;
+            text-align: center;
+            font-family: "Poppins", sans-serif;
+            margin-top: 40px;
+        }
+
+        footer a {
+            color: #ffc400;
+            text-decoration: none;
+            margin: 0 5px;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        header {
+            background-color: #ffbf00;
+            padding: 20px;
+            text-align: center;
+            color: #fff;
+        }
+
+        h1, h2 {
+            color: #ff9900;
+        }
+
+        .main-section {
+            padding: 40px 20px;
+        }
+
+        .info-section, .form-section {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-group label {
+            font-weight: bold;
+        }
+
+        .btn-warning {
+            background-color: #ffc107;
+            border: none;
+        }
+
+        ul li span {
+            font-weight: bold;
+        }
+
+        .spaced-form {
+            margin-left: 30px;
+        }
+
+        .job-description {
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            font-size: 16px;
+            line-height: 1.6;
+            padding: 30px;
+            margin-top: 30px;
+        }
+
+        .job-description h2,
+        .job-description h4 {
+            color: #ff9900;
+        }
+        .apply-btn {
+    background-color: #ff9900;
+    color: white;
+    padding: 12px 25px;
+    font-size: 18px;
+    border-radius: 30px;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.apply-btn:hover {
+    background-color: #e68a00;
+    transform: translateY(-2px);
+    text-decoration: none;
+}
+
+
+        @media (max-width: 767px) {
+            .main-section {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <img src="images/vision.png" alt="" class="navbar-brand img-fluid">
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item active">
+                    <a class="nav-link" href="index.html">Home <span class="sr-only">(current)</span></a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="aboutus.html">About Us</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link" href="service.html">Services</a>
+                    <div class="dropdown-content">
+                        <a href="tarining page.html">Training</a>
+                        <a href="machin operter.html">CNC/VMC Machine Operator</a>
+                        <a href="job and developer.html">CNC/VMC Job and Developer</a>
+                        <a href="Design and Development.html">Design and Development</a>
+                        <a href="Technical Staff.html">Technical Staff</a>
+                        <a href="office Admin.html">Office & Admin Staff</a>
+                        <a href="House keeping staff.html">House Keeping Staff</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="plasment.html">Placement</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact us.html">Contact Us</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <header>
+        <h1>TATA Company</h1>
+        <p>Design and Development - Career Opportunities</p>
+    </header>
+
+    <div class="container main-section">
+        <div class="row">
+            <!-- Left Side - Info -->
+            <div class="col-md-12 info-section">
+                <h2>Roles in Design & Development</h2>
+                <ul>
+                    <li><span>Software Developers:</span> Develop software applications.</li>
+                    <li><span>UI/UX Designers:</span> Design user-friendly interfaces.</li>
+                    <li><span>Product Designers:</span> Design functional physical products.</li>
+                    <li><span>Web Developers:</span> Build and maintain websites.</li>
+                    <li><span>Graphic Designers:</span> Create visual content.</li>
+                    <li><span>Game Developers:</span> Build video games and mechanics.</li>
+                    <li><span>System Engineers:</span> Implement and maintain systems.</li>
+                </ul>
+
+                <h2>Steps to Apply</h2>
+                <ul>
+                    <li>Register with us</li>
+                    <li>Attend training and get certified</li>
+                    <li>Apply with your certificate</li>
+                    <li>Visit our office for verification</li>
+                </ul>
+
+                <!-- Job Description Section -->
+                <div class="job-description mt-4 p-4">
+                    <h2 class="mt-4">Job Title: Proposal Lead / Business Development Coordinator</h2>
+
+                    <p><strong>Applicable Fields:</strong> CNC/VMC Machine Operation & Programming, Job Work & Development, Design & Development, Technical, Administrative & Housekeeping Roles</p>
+
+                    <h4 class="mt-4">Job Summary:</h4>
+                    <p>
+                        We are seeking a motivated and detail-oriented professional to lead the preparation and submission of winning proposals.
+                        This role is critical in driving business growth across the organization. The Proposal Lead will coordinate cross-functional
+                        teams in responding to RFQs, RFPs, and RFIs, ensuring high-quality, on-time, and competitive submissions.
+                    </p>
+
+                    <h4 class="mt-4">Key Responsibilities:</h4>
+                    <ul>
+                        <li>Act as the central point of contact for assigned proposals.</li>
+                        <li>Lead the Business Development Team to deliver high-quality bids.</li>
+                        <li>Analyze RFQs, RFPs, and RFIs to develop strategic proposal outlines.</li>
+                        <li>Facilitate brainstorming sessions to develop innovative and compliant solutions.</li>
+                        <li>Guide the proposal development process and obtain necessary reviews and approvals.</li>
+                        <li>Ensure all submissions meet technical specifications and client requirements.</li>
+                        <li>Conduct feasibility studies on tools, machines, and materials for manufacturing proposals.</li>
+                        <li>Coordinate RFQ marketing efforts for global manufacturing sites.</li>
+                        <li>Oversee continuous improvement of quotation work packages.</li>
+                        <li>Ensure timely and accurate submissions for new and existing clients.</li>
+                    </ul>
+
+                    <h4 class="mt-4">Required Skills & Competencies:</h4>
+                    <ul>
+                        <li>Strong collaboration and leadership abilities across diverse teams.</li>
+                        <li>Excellent analytical and organizational skills.</li>
+                        <li>High attention to detail and commitment to quality.</li>
+                        <li>Knowledge of CNC/VMC machines and manufacturing tools is a plus.</li>
+                    </ul>
+
+                    <h4 class="mt-4">Benefits:</h4>
+                    <ul>
+                        <li>Contribution to business growth through successful proposal wins.</li>
+                        <li>Timely submission of RFQs and standardization of proposal processes.</li>
+                        <li>Career advancement opportunities in a technical and professional environment.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="text-center mt-4">
+        <a href="placement_apply.html" class="apply-btn">Apply Now</a>
+    </div>
+    
+
+    <footer>
+        <p>
+            <a href="index.html">Home</a> |
+            <a href="about us.html">About</a> |
+            <a href="service.html">Service</a> |
+            <a href="plasment.html">Placement</a> |
+            <a href="contact us.html">Contact</a> |
+            <a href="tarining page.html">Training</a>
+        </p>
+        <p>© 2025 VISION. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function validateForm() {
+            const phone = document.getElementById('phone').value;
+            const file = document.getElementById('cv').value;
+            const allowedExt = /(\.pdf|\.doc|\.docx)$/i;
+
+            if (!/^\d{10}$/.test(phone)) {
+                alert("Enter a valid 10-digit phone number.");
+                return false;
+            }
+
+            if (!allowedExt.exec(file)) {
+                alert("Please upload file in .pdf, .doc, or .docx format.");
+                return false;
+            }
+
+            return true;
+        }
+    </script>
+
+</body>
+</html>
