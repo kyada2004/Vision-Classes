@@ -14,12 +14,15 @@ $name = htmlspecialchars($_POST['name']);
 $email = htmlspecialchars($_POST['email']);
 $message = htmlspecialchars($_POST['message']);
 
-$sql = "INSERT INTO contacts (name, email, message) VALUES ('$name', '$email', '$message')";
+$stmt = $conn->prepare("INSERT INTO contacts (name, email, message) VALUES (?, ?, ?)");
+$stmt->bind_param("sss", $name, $email, $message);
 
-if ($conn->query($sql) === TRUE) {
+if ($stmt->execute()) {
+    $stmt->close();
     header("Location: contact us.html");
 } else {
-    echo "Error: " . $sql . "<br>" . $conn->error;
+    echo "Error: " . $stmt->error;
+    $stmt->close();
 }
 
 $conn->close();

@@ -12,7 +12,7 @@
 
     $cvName = $_FILES['cv']['name'];
     $cvTmp = $_FILES['cv']['tmp_name'];
-    $cvPath = "Admin/uploads/" . basename($cvName);
+    $cvPath = "admin/uploads/" . basename($cvName);
 
     if (move_uploaded_file($cvTmp, $cvPath)) {
         // Get form data

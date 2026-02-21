@@ -18,10 +18,10 @@ if ($password !== $confirm) {
     die("Passwords do not match.");
 }
 
-#$hashedPassword = password_hash($password, PASSWORD_DEFAULT);
+$hashedPassword = password_hash($password, PASSWORD_DEFAULT);
 
 $stmt = $conn->prepare("INSERT INTO users (email, password) VALUES (?, ?)");
-$stmt->bind_param("ss", $email, $password);
+$stmt->bind_param("ss", $email, $hashedPassword);
 
 if ($stmt->execute()) {
     header("Location: login page.html");

@@ -21,23 +21,27 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
   }
 
   // Hash the new password
-  //$hashed_password = password_hash($new_password, PASSWORD_DEFAULT);
+  $hashed_password = password_hash($new_password, PASSWORD_DEFAULT);
 
   // Check if the Gmail ID exists in the user table
-  $checkUser = "SELECT * FROM users WHERE email = '$email'";
-  $result = $conn->query($checkUser);
+  $checkStmt = $conn->prepare("SELECT id FROM users WHERE email = ?");
+  $checkStmt->bind_param("s", $email);
+  $checkStmt->execute();
+  $checkStmt->store_result();
 
-  if ($result->num_rows > 0) {
+  if ($checkStmt->num_rows > 0) {
+    $checkStmt->close();
     // Update the password
-    $update = "UPDATE users SET password='$confirm_password' WHERE email='$email'";
-    if ($conn->query($update) === TRUE) {
+    $updateStmt = $conn->prepare("UPDATE users SET password=? WHERE email=?");
+    $updateStmt->bind_param("ss", $hashed_password, $email);
+    if ($updateStmt->execute()) {
         echo "<script>alert('Password update successful!'); window.location.href='login page.html';</script>";
-    
     } else {
-        echo "<script>alert('Error updating password');window.location.href='reset password.html'</script>". $conn->error;
-    
+        echo "<script>alert('Error updating password');window.location.href='reset password.html';</script>";
     }
+    $updateStmt->close();
   } else {
+    $checkStmt->close();
     echo "<script>alert('Gmail ID not found.');window.location.href='reset password.html';</script>";
   }
 }
