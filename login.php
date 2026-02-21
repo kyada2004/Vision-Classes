@@ -23,7 +23,7 @@ function checkLogin($conn, $table, $email, $password, $redirectUrl) {
         $stmt->bind_result($stored_password);
         $stmt->fetch();
 
-        if ($password === $stored_password) {
+        if (password_verify($password, $stored_password)) {
             echo "<script>alert('Login successful!'); window.location.href='$redirectUrl';</script>";
             $stmt->close();
             return true;
